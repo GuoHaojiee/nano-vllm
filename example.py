@@ -13,7 +13,8 @@ def main():
     if len(sys.argv) > 1:
         prompts = sys.argv[1:]
     else:
-        prompts = ["introduce yourself"]
+        prompts = ["你是？"
+                   , "武汉市多大？"]
 
     prompts = [
         tokenizer.apply_chat_template(
